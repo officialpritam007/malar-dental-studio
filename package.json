@@ -1,0 +1,1 @@
+{"description":"Website for Malar Dental Studio, a gentle family dental clinic in Kakkanad, Kochi.","devDependencies":{"typescript":"^5.7.2","vite":"^6.0.7"},"name":"malar-dental-studio","private":true,"scripts":{"build":"tsc --noEmit && vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
